@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Domain Search</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Domain Search</h1>
+    <p class="subtitle">Check availability and pricing for domain names</p>
+
+    <form id="search-form">
+      <div class="search-box">
+        <input
+          type="text"
+          id="domain-input"
+          placeholder="example.com"
+          autocomplete="off"
+          required
+        >
+        <button type="submit" id="search-btn">Search</button>
+      </div>
+    </form>
+
+    <div id="result" class="result hidden"></div>
+
+    <div id="suggestions" class="suggestions hidden">
+      <h3>Try other extensions</h3>
+      <div id="suggestions-list" class="suggestions-list"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
